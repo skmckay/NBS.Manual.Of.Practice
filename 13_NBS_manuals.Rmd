@@ -89,6 +89,9 @@ These are resources for helping engineers and designers navigate alternatives an
   - [Iowa River Restoration Toolbox](https://www.iowadnr.gov/environmental-protection/water-quality/river-restoration)
   - [Philadelphia stream and ecological restoration design resources](https://water.phila.gov/contractors/ecological-restoration/)  
   - [NCHRP Guidance for Design Hydrology for Stream Restoration and Channel Stability (Bledsoe et al. 2017)](https://www.nationalacademies.org/publications/24879)
+  - [Inland Navigation: Channel Training Works (ASCE MOP124 2012)](https://ascelibrary.org/doi/book/10.1061/9780784412534)
+  - [Layout and design of shallow-draft waterways (USACE EM 1110-2-1611)](https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-1611.pdf)
+  - [Sedimentation Investigations of Rivers and Reservoirs (USACE EM 1110-2-4000)](https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM%201110-2-4000_FINAL_14Feb2025.pdf)
   
 - Wetland design  
   - [Wetlands Engineering Handbook (Hayes et al. 2000)](https://erdc-library.erdc.dren.mil/items/81b728f7-7371-4ef8-e053-411ac80adeb3)
@@ -120,7 +123,8 @@ These are resources for helping engineers and designers navigate alternatives an
   - [Low cost shore protection...A guide for engineers and contractors (USACE update)](https://dnr.maryland.gov/ccs/documents/ls/armycorps_contractorsguide.pdf)  
   - [Shore erosion control guidelines for waterfront property owners, 2nd Edition (Maryland 2008)](https://dnr.maryland.gov/ccs/Publication/shoreerostext.pdf)
   - [Dynamic revetment (Bond 2026)](https://ir.library.oregonstate.edu/downloads/tx31qt61f)  
-  - [Living shorelines for Florida: A practical guide for building coastal resilience](https://floridapress.org/9781683405504/living-shorelines-for-florida/) 
+  - [Living shorelines for Florida: A practical guide for building coastal resilience](https://floridapress.org/9781683405504/living-shorelines-for-florida/)
+  - [Engineering practice guide for oyster reefs : a natural infrastructure approach for coastal systems (Godsey et al. 2026)](https://erdc-library.erdc.dren.mil/entities/publication/b2ebed09-0927-401e-bec9-9b543ddece3c)
 
 - Transportation resources (extremely cherry-picked and mostly for context)  
   - [Stream Crossings for People, Fish, and Wildlife](https://www.policyinnovation.org/insights/built-to-last)  
