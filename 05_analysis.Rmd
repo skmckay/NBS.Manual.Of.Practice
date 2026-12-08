@@ -12,3 +12,12 @@ Key topics:
 - Estimating cost: capital, adaptive management, operations and maintenance, end of life. Economic issues like discounting and life span.  
 - Non-monetary costs: social capital, political will, reversibility.  
 
+## Potential References
+
+Cost estimation guidance (ISO, USACE)  
+
+Levels of effort (Harris et al., USACE cost engineering, HEC model manual)  
+
+International NNBF guidelines  
+
+Life cycle cost analysis  

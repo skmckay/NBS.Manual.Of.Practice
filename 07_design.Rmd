@@ -10,3 +10,11 @@ Key topics:
 - Integrated modeling to inform design.  
 - Hazard-resilient design and reliability analysis.  
 - Adaptability to shifting baselines: climate, land use, population growth.
+
+## Potential References
+
+Ostrow  
+
+Bredes  
+
+Dynamic revetment

@@ -6,7 +6,19 @@ Author1, Author2, and Author3
 
 Key topics:  
 
+- Project management.  
 - Interdisciplinary dialog.  
 - Best practices for incorporating different ways of knowing.  
-- Initiating community processes: stakeholder analysis, outreach mechanisms and tools.  
-- Facilitation and engagement processes: visioning, charettes, prioritization, elicitation, etc.
+- Initiating community processes: stakeholder analysis, ladder of participation, outreach mechanisms and tools.  
+- Facilitation and engagement processes: visioning, charettes, prioritization, elicitation, etc.  
+- Conflict resolution and mediation.  
+
+## Potential References
+
+Arnstein's ladder  
+
+Stakeholder analysis
+
+Initiating SDM (Crawford)  
+
+Teaming literature  

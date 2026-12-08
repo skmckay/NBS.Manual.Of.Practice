@@ -9,3 +9,12 @@ Key topics:
 - Identifying management actions and combining actions into alternatives.  
 - Decision-making processes.  
 - Navigating trade-offs in multi-benefit designs.
+
+## Potential References
+
+Utoy paper (Menichino et al.)  
+
+EBA framework (Fischenich)  
+
+USACE Planning process (Yoe and Orth)  
+

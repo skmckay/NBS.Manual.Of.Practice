@@ -9,3 +9,11 @@ Key topics:
 - Preliminary monitoring: baseline, construction, compliance, early performance.  
 - Adaptive management: governance, triggers, actions.  
 - Transition to long-term operator.
+
+## Potential References
+
+USACE guide (Fischenich)  
+
+DOI guide (Williams)
+
+NNBF guidelines  

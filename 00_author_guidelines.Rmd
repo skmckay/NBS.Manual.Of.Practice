@@ -1,16 +1,261 @@
 # Author Guidelines {-}
 
-<span style="color: red;">ALL CONTENT IN THIS REPORT IS PRELIMINARY AND DRAFT. DO NOT REFERENCE FOR ANY PURPOSE.</span>
+<span style="color: red;">The author guidelines are a living document, which will be edited as questions arise during manual development.</span>
 
-Level setting at the beginning. This is what the manual does. A reader should take away the following. Chapters need to give this information so the reader is walking away with practitioner guidance. 
-This what the manual does not do. 
+Version: December 2026
 
-What do we want of people? Insert content on issues like:  
+## What is author guidance?
 
-- ASCE MOP process and style guide.  
-- Decision process  
-- Style. How consistent is the structure across chapters? Probably variable content. Consistent level of detail in terms of length. Provide general word count and number of figures/tables; these are order-of-magnitude targets. Max of one graphic device per 500 words.  
-- Content. How much lit review and case study? What is the tone? Directing the authors to representative resources (e.g., AASHTO green book). Manual will have an instructional tone. Providing example paragraphs with contrasting tone. Case study examples are helpful, but need to be limited to clearly demonstrative issues (perhaps one call-out box per chapter?).
-- Formatting. Color schemes, page orientation, etc.   
-- Figures and tables. Graphics and visuals? Limitations or differences for print layout?  
-- Document download and editing. Workflow for collaboration on drafts and upload to ebook. Author teams develop drafts and periodically send to editorial team for archival on ASCE server. 
+The [American Society of Civil Engineers (ASCE)](https://www.asce.org/) maintains publishing guidelines and recommendations for [manuals](https://ascelibrary.org/author-center/manuals-practice) and [books](https://ascelibrary.org/author-center/books-style-guide#book-manuscript), and this manual of practice (MOP) will follow all ASCE procedures and methods. This document summarizes a variety of informal tips, procedural recommendations, and frequently asked questions (FAQs) to facilitate development of this particular MOP. The goal of this document is NOT to capture every dimension of manual assembly and production, and it does NOT represent ASCE policy or publishing guidance. 
+
+Instead, our goal is to openly share information across the writing team. The author guidance will be augmented and revised as the manual is developed in response to questions and dialog among team members. At present, the author guidance generally addresses a few overarching questions, namely:  
+
+- What are their roles and responsibilities of the individuals involved in developing the manual?  
+- What are the professional norms and expectations of team members?  
+- What are the goals of a manual of practice?  
+- How is manual content developed?  
+- Are there key stylistic or formatting requirements to be aware of?  
+- How will documents be shared during development?
+
+
+## Roles and Responsibilities
+
+Across ASCE, dozens of professionals are engaged in development of this manual of practice. Levels of participation vary from high-level oversight to contributions of individual figures. This section describes the anticipated roles of many of the participants in this process. The roles are arrayed chronologically based on their historic roles in initiating and developing the MOP.
+
+**NNBI Technical Committee**
+
+ASCE’s Environmental and Water Resources Institute (EWRI) maintains a [standing technical committee focused on natural infrastructure](https://www.asce.org/communities/institutes-and-technical-groups/environmental-and-water-resources-institute/committees/ewri-governing-board/technical-coordination-executive-committee/hydraulics---waterways-council/natural-and-nature-based-infrastructure-systems). The committee was chartered in 2020 with the goals of leading society-wide initiatives on education (e.g., [ISLE webinar series](https://nicholasinstitute.duke.edu/project/infrastructure-sustainability-learning-isle-initiative)), ASCE policy (e.g., [Policy Statement 575](https://www.asce.org/advocacy/policy-statements/ps575---nature-based-solutions)), advocacy, and technical standards. This committee organized foundational workshops leading to the society’s development of an MOP. This committee informally advises the editorial team, and many of the committee members are engaged as contributors; however, there is no formal approval or oversight role of the committee in the MOP.
+
+**ASCE’s NBS Task Force**
+
+An informal coalition of engineering professionals and ASCE staff formed in 2024 to initiate development of the MOP. To date, this group has provided feedback on preliminary scoping processes, informed selection of the editors and blue ribbon panel, and submitted proposals to secure funding for manual development. The task force is initiating and coordinating other potential manuals on specific types of NBS. The task force has initiated this MOP process but will no longer serve an official role in MOP supervision as of January 2027.
+
+**ASCE Staff**
+
+Natural infrastructure is highly relevant to multiple ASCE institutes, centers, committees, and initiatives. Full-time, professional staff provide critical continuity across the professional society’s 150,000+ members. Their roles in the MOP are to: (1) coordinate and connect professionals across ASCE, (2) serve as lead points of contact for any grant funding supporting the manual, and (3) provide administrative support to the process in terms of file sharing and access to the publishing team.
+
+**EWRI Executive Committee**
+
+This executive committee of EWRI oversees all technical manuals developed within EWRI with specific roles to: (1) approve the selection of manual editors, (2) approve selection of the blue ribbon panelists, and (3) ensure the quality of the review, response, and revision processes.
+
+**Blue Ribbon Panel**
+
+ASCE’s process for developing manuals of practice requires identification of a high-level, technically-oriented, “blue ribbon panel”. This panel is comprised of experts relevant to the content of any given manual. For this manual, an open call for nominations was distributed throughout EWRI. Dozens of applicants were reviewed by members of the NBS Task Force. The selection committee sought to balance the panel based on depth of experience with NBS, areas of civil engineering practice (e.g., coastal, freshwater, geotechnical), geographic diversity, and disciplinary breadth (i.e., inclusion of representatives from non-engineering backgrounds given the breadth of NBS). Select panelists were also invited to complement these perspectives and create a balanced view of NBS. All panelists were submitted for approval by the EWRI Executive Committee.
+
+The Blue Ribbon panel will generally provide technical review of the manual and rigor of the MOP development process.  The major roles and duties of the panel are review and input to the editorial team at the following stages:  
+
+- Dec 2026: Initiate panel process with outline of roles and timelines.  
+- Feb 2027: Comments on the manual development approach. High-level outline of chapter titles and general themes.  
+- Apr 2027: Review two-page synopses of chapters outlining anticipated topics.  
+- Jan-Feb 2028: Formal comment on second drafts of chapters (editors provide comments on initial drafts). Comments will be provided in a four-part structure describing: (1) a one-sentence summary, (2) a description of the technical issue, (3) the relative importance of the comment, and (4) a pathway to resolution.  
+- Jun-Jul 2028: Review of response-to-comments and revisions.  
+
+**MOP Editors**
+
+The three MOP editors (Emily Corwin, Troy Dorman, and Kyle McKay) are the primary points-of-contact for the manual and are accountable for guiding its technical direction and scope. The editors provide the continuity between oversight bodies (i.e., the EWRI technical committee and the Blue Ribbon Panel), technical contributors (i.e., chapter leads and authors), and ASCE. Editors were selected based on an open solicitation of nominations distributed across EWRI, and the NBS Task Force recommended editors to the EWRI Executive Committee for approval.
+
+The following roles are the primary functions of the editorial team:  
+
+- Develop the scope and goals for the manual.  
+- Provide a general suite of topics to be covered in the chapter.  
+- Identify potential chapter leads and contributors.  
+- Oversee content development at the scale of both the manual as a whole as well as individual chapters.  
+- Align content and stylistic “voice” across chapters.  
+- Coordinate across all parties.  
+- Adjudicate any disagreements about scope, content, or edits.  
+- One editor will be assigned to each chapter and is expected to contribute at the authorship scale to this content.
+
+**Project Managers**
+
+While not required by ASCE, the NBS Task Force recommended project managers guide the manual development process given the logistical and technical complexity of a manual anticipated to include more than 100 contributors. Two project managers (Nicole del Monaco and Maggie Libby) are facilitating the manual process and supporting development through:  
+
+- Contributing to author guidance and alignment with ASCE publishing processes.  
+- Facilitating meetings of the various groups involved in the manual (blue ribbon panel, editors, chapter leads, etc.).  
+- Facilitating author team meetings (when asked by chapter leads).  
+- Coordinating publishing logistics with ASCE staff and editorial teams.
+
+**Chapter Leads**
+
+The initial MOP for natural infrastructure is anticipated to have approximately 10 chapters. Two chapter leaders will be identified for each chapter. Chapter leads, who will serve as the primary points-of-contact for development of content and response to review, are being identified to generally represent one state-of-the-practice viewpoint (i.e., a “practitioner” or “designer”) and one state-of-the-science viewpoint (i.e., a researcher or theoretician). The goal of these pairings is to balance the needs for a manual to be both cutting-edge as well as practical. Across chapters, the editors are seeking to identify a group of chapter leaders that represent multiple geographic experiences, organizational contexts, and areas of civil engineering practice. All chapters will include at least one engineer and member of ASCE, but other disciplinary expertise may be included as chapter leaders as appropriate.
+
+The chapter leaders have multiple roles and responsibilities:  
+
+- Work with the editors to identify appropriate contributors.  
+- Establish a clear and transparent model for determining authorship contributions and order of authors.  
+- Lead development of chapter content.  
+- Coordinate content with editors.  
+- Convene contributors for dialog about best practices and adjudicate any disagreements professionally and respectfully.  
+- Elevate any author agreements or technical disagreements to the editors.  
+- Response to review comments.  
+- Meet major submission deadline, which are anticipated to include:  
+  - Mar 2027: Two-page synopses of chapters outlining anticipated topics.  
+  - Nov 2027: A full draft of the chapter content for editorial input.  
+  - Jan 2028: A second draft of chapter content revised in light of editorial feedback, which will be submitted to the Blue Ribbon Panel.  
+  - May 2028: A revised third draft of chapter content along with a response-to-comment document.
+
+
+**Chapter Contributors**
+
+Technical experts from both engineering and non-engineering disciplines will collaborate on chapter content, under the leadership and guidance of the chapter leads. Contributors are expected to:  
+
+- Attend author meetings and contribute actively, openly, and constructively.  
+- Add and edit content as agreed upon with other authors.  
+- Synthesize content and methods from other resources.  
+- Assist chapter leads with response to review.
+
+**ASCE Publishing Team**
+
+In addition to being the nation’s oldest professional society for civil engineers, ASCE is also a publisher that produces journals, books, manuals, and other content types. As the content for the manual matures, the editors will work closely with the publishing team of copy editors, technical editors, and production staff to transition the manuscript into formats for publication. The role will include style compliance, copyright release, copy editing, and other manuscript preparation steps. These steps are anticipated to largely occur from June-December of 2028.
+
+## Code of Conduct
+
+The manual of practice will be developed collaboratively by a large team, and the editors are committed to providing an inclusive, respectful, and safe environment for all participants. Our goal is to foster a collegial atmosphere that advances the field of practice, builds a community of professionals working on nature-based solutions, and supports the professionals involved both professionally and personally. 
+
+We will follow [ASCE’s code of conduct](https://www.asce.org/about-asce/code-of-conduct) that supports all of the society’s activities. Additionally, the editors expect for all participants to act with integrity and treat others with respect. Our code of conduct applies to anyone attending any meeting, event, or communication geared toward development and publication of the MOP. This includes author meetings and calls (both virtual and in-person), email or exchanges on digital platforms, public engagement workshops or outreach events, and any other interactions among participants. All participants agree to comply with the following expectations:  
+
+- Commit to creating a manual that advances the engineering profession and is based in the best-available science and practice.  
+- Create a collaborative environment that is enjoyable for all.  
+- Respect other participants by acknowledging their professional expertise and lived experience as well as their contributions of time and energy.  
+- Be kind in both giving and accepting feedback.  
+- Acknowledge and address challenges before they escalate.  
+- Communicate openly and honestly with the entire MOP team.
+
+Participants who observe any form of discrimination or harassment, including sexual harassment and bullying, are encouraged to notify the editors and project managers.
+
+
+## What are the goals of a manual of practice?
+
+[ASCE's Manuals and Reports on Engineering Practice](https://ascelibrary.org/topic/ascebookseries/b-mop), commonly called manuals of practice, provide in-depth technical treatment of a single topic. Unlike journal articles, which advance the state of knowledge one study at a time, an MOP synthesizes what the profession collectively knows and translates it into guidance that a practicing engineer can apply. ASCE describes MOPs as documents that also analyze the limits and appropriate uses of the methods and technologies they present. The review by the Blue Ribbon Panel and approval by the EWRI Executive Committee give MOPs standing with engineers and agencies as authoritative references.
+
+For this manual, our intended reader is a practicing civil engineer (that is part of an interdisciplinary project team) who is responsible for planning, designing, constructing, or maintaining a nature-based solution. After reading a chapter, readers should be able to:  
+
+- Understand the importance of this project phase.  
+- Identify the key processes, data, and analyses that drive this phase of implementation.  
+- Apply concepts and frameworks to their own project.  
+- Recognize the major uncertainties and risks, and how practitioners manage them.  
+- Locate more detailed technical resources for specific features or settings.
+
+Chapters therefore need to deliver practitioner guidance rather than a survey of the topic. A useful test for any section is to ask, "What would an engineer do differently after reading this?"
+
+It is equally important to be clear about what this manual does not do. The manual is not a design standard or code, and it does not establish mandatory requirements. It does not replace professional judgment, site-specific analysis, or the regulatory requirements of any jurisdiction. It is not a comprehensive literature review, a catalog of case studies, or a policy document. Where detailed, feature-specific design procedures already exist, the manual should summarize their basis and direct readers to them rather than reproduce them. The manual seeks to address the concerns and roles of an engineer on a team, and other resources are recommended for other roles on the team.
+
+**Content and Tone**
+
+Manuals of practice are instructional documents, and chapters should be written in an instructional tone: direct, active, and focused on how and why to do something. As a model, authors may find it helpful to review well-regarded technical guidance from other areas of conventional civil engineering practice, such as the [AASHTO "Green Book" (A Policy on Geometric Design of Highways and Streets)](https://store.transportation.org/item/collectiondetail/180).  
+
+*Literature review*. Chapters should be grounded in the literature, but citations should support guidance rather than substitute for it. Background material should be limited to what a reader needs to understand and apply the recommendations. 
+
+*Case studies*. Case studies are helpful when they clearly demonstrate a specific issue, such as a design decision, a failure mode, or an adaptive management response. They should be brief and targeted rather than descriptive project profiles. We anticipate approximately one to two case study call-out boxes per chapter. 
+
+*Example of contrasting tone*. The two paragraphs below cover similar (hypothetical) content. The first reads like a literature review; the second reads like a manual of practice.
+
+Literature-review tone (**avoid**): “Numerous studies have examined the stability of large wood structures in rivers. Smith (2015) found that buoyancy forces were the primary driver of failure, while Jones et al. (2018) emphasized the role of drag. Other researchers have explored anchoring approaches, with mixed results.”
+
+Manual-of-practice tone (**preferred**): “Designers should evaluate both buoyancy and drag when sizing large wood structures, because either can control stability depending on submergence and flow velocity. Where buoyancy governs, ballast or anchoring is typically required. Chapter X presents a step-by-step stability analysis, and Box X-1 illustrates its application at a site where anchoring was redesigned after a flood.”
+
+
+## Where does this Manual fit relative to other existing manuals?
+
+A large and growing body of NBS guidance already exists, but it is scattered across agencies, professional societies, standards bodies, and allied disciplines, and much of it predates the term "nature-based solutions" (e.g., guidance on stream restoration, soil bioengineering, living shorelines, wetland creation, beneficial use of dredged sediment, and green stormwater infrastructure). This manual is intended to complement, not duplicate, these resources.
+
+Engineering guidance often exists in three broad tiers:  
+
+- High-level guidance establishes principles, definitions, and frameworks.  
+- Alternatives analysis guidance helps practitioners select among NBS and conventional options for a given problem.  
+- Performance-based design guidance provides detailed procedures for specific features.
+
+This manual seeks to provide the engineering foundations that bridge these three types of guidance, but it primarily services as high-level guidance for an engineering audience (rather than an interdisciplinary audience). In practice, this means chapters should (1) synthesize the engineering principles that cut across NBS types, (2) help practitioners select and combine approaches, and (3) point readers to the best available feature-specific guidance for detailed design. 
+
+To support authors, the editors maintain a [curated list of NBS design guidance](https://skmckay.github.io/NBS.Manual.Of.Practice/existing-nbs-manuals.html) organized by guidance type and topic, which will be released as an appendix to the manual. This list is not exhaustive, and authors are encouraged to suggest additions.
+
+
+## How is manual content developed? 
+
+Chapter content will be developed iteratively, with the scope of each chapter becoming progressively more detailed and more thoroughly reviewed over time. The major steps are:  
+
+- Chapter outlines. The editors provide an initial outline of chapter titles and general themes, which is reviewed by the Blue Ribbon Panel (Feb 2027).  
+- Two-page synopses. Chapter leads, working with their assigned editor and contributors, prepare a two-page synopsis that describes the chapter's purpose, intended reader takeaways, anticipated sections, and key resources (Mar 2027). Synopses allow the editors to identify gaps and overlaps across chapters before significant writing begins.  
+- First draft. Author teams develop a full draft for editorial input (Nov 2027). Editors review drafts for technical content and assess gaps across chapters.  
+- Second draft. Author teams revise in response to editorial comments, and the second draft will be submitted to the Blue Ribbon Panel (Jan 2028).  
+- Third draft and response to comments. Author teams revise the chapter and prepare a written response to each Blue Ribbon Panel comment (May 2028). Consistent with ASCE procedures, any panel recommendation that is not adopted must be addressed in writing.
+Publication. The editors work with ASCE's publishing team on aligning style and voice, copy editing, permissions, and production (Jun-Dec 2028).
+
+Within each chapter, the chapter leads will establish how writing is divided among contributors and how authorship contributions and order are determined. Regardless of how writing is divided, chapter leads are responsible for integrating sections into a coherent chapter with a single voice.
+
+**Citations and Permissions**
+
+Authors should track the source of every figure, table, and quotation from the start. ASCE requires permission to reuse non-original figures, tables, and text extracts (generally 100 or more words, or two or more paragraphs), and permissions can take two to three months to obtain. Material created by the author team is considered original, and U.S. Government publications generally do not require permission. Authors should flag any borrowed material to their chapter lead and editor as early as possible so that permissions can be requested well before the final manuscript is due.
+
+**Use of Artificial Intelligence (AI)**
+
+Generative AI tools (e.g., ChatGPT, Claude, Copilot) are increasingly part of professional workflows, and the editors recognize that they can be useful when used responsibly. ASCE follows the Committee on Publication Ethics (COPE) guidelines on AI and authorship, and AI tools cannot be listed as an author. The editors require authors to disclose whether AI tools were used in preparing a manuscript. Authors remain fully responsible for the accuracy, originality, and appropriate citation of all content they submit, regardless of the tools used to produce it.
+
+Appropriate uses of AI may include:  
+
+- Brainstorming. Using AI as a thinking partner to generate ideas, outline sections, or identify topics that may be missing.  
+- Literature discovery and summary. Using AI to help find and summarize sources, provided that the author reads and verifies each source before citing it. AI tools can produce plausible-sounding but nonexistent or misattributed references.  
+- Editing. Using AI to improve clarity, grammar, and concision of text the author has written.
+
+Inappropriate uses include:  
+
+- Submitting AI-generated text that the author has not carefully read, verified, and revised.  
+- Citing sources the author has not personally reviewed.  
+- Using AI to generate figures or images for the manual, since these raise copyright and accuracy concerns.  
+- Uploading draft manual content, review comments, or other unpublished material from team members into AI tools that retain or train on user data.
+
+A simple principle applies: value your own work enough to read it, and value reviewers' time by thoughtfully preparing and editing it. Editors and Blue Ribbon Panel members will spend substantial volunteer time reviewing drafts, and every chapter should reflect the authors’ expertise and judgment.
+
+## Style and Formatting 
+
+ASCE provides detailed [manuscript preparation guidance for books and manuals in the ASCE Author Center](https://ascelibrary.com/author-center/books). The final manuscript will follow these requirements, and the ASCE publishing team will apply final styling during production. The summary below highlights the items that most affect authors during drafting.
+
+**Structure and Length**
+
+Chapters will vary according to content being covered. However, they should generally be in the range of 8,000-10,000 words of body text. References will not be counted in word count. These are order-of-magnitude targets rather than strict limits. The chapter leads will provide target word counts with each chapter synopsis.
+
+Graphics (figures, tables, and boxes) should support the text rather than substitute for it. As a guideline, chapters should include no more than one graphic device per 500 words.
+
+Headings should be short, parallel, and free of abbreviations. Use no more than three or four heading levels, and avoid a single subheading under a heading. Chapter titles should be no more than 10 words and punctuation free.
+
+**Writing Style**
+
+Writing style will vary, and the editors will work to align style after the manual is drafted. However, a few general notes on writing style will reduce edits later.  
+
+- Use active voice and direct statements.  
+- Use inclusive language and avoid gendered defaults (e.g., "the engineer" rather than "he or she").  
+- Spell out abbreviations and acronyms the first time they appear in each chapter (ASCE and NBS are exceptions).  
+- Avoid footnotes and endnotes.  
+- Use SI units, although customary units may be used parenthetically if conventional in a field-of-practice.  
+- References: Use the author-date system in text (e.g., Compton 2018), with a reference list at the end of each chapter formatted in Chicago style. Every in-text citation must appear in the reference list, and vice versa.  
+- ASCE's style references include the Chicago Manual of Style and standard engineering dictionaries. Authors do not need to master these during drafting; the publishing team will address detailed style during copy editing.
+
+**Formatting**
+
+During drafting, author teams should use the chapter template provided by the editors. (**ADD DOWNLOAD LINK HERE WHEN AVAILABLE**). In general, try to use minimal formatting with only headers, bold, and italics. Be sure to include figure captions. One file per chapter. No Microsoft Word text boxes, field codes, or internal links.
+
+Figures and Tables
+Number figures and tables sequentially for your chapter (e.g., Figure 1, Table 1). Table titles appear above the table; figure captions appear below the figure. Number call-out boxes (e.g., case studies) like figures and tables (e.g., Box 1) with captions above the box.
+
+Use clearly distinguishable colors and avoid very light colors (e.g., yellow or lime green). The manual will ultimately use [viridis color palettes](https://waldyrious.net/viridis-palette-generator/), so developing figures in this color scheme will ultimately save work. 
+
+Crop photographs to remove clutter and avoid recognizable people unless a photography consent form is obtained. Add labels or arrows in a photo editor rather than in Word or PowerPoint. Include photo credits for all images submitted.
+
+Include a credit line for any figure or table not created by the author team, and track its permission status (see "How is manual content developed?").
+
+## Document Sharing and File Management 
+
+With approximately 10 chapters and more than 100 contributors, clear file management is essential to avoid lost work and conflicting versions. Our approach is simple: author teams work freely on their own drafts, and the editorial team maintains an official copy of each chapter at every major milestone.
+
+Chapter leads decide how their teams collaborate on that draft (e.g., a shared document with tracked changes or comments, a github repo, submission of sections to leads). At each major milestone, chapter leads submit the current draft to the editorial team, which archives it publicly on the [manual’s living ebook](https://skmckay.github.io/NBS.Manual.Of.Practice/). These archived versions form the record of the manual's development and of the review process. Archived versions will be created at the following milestones:  
+
+- Mar 2027: Two-page synopsis.  
+- Nov 2027: First draft (for editorial review).  
+- Jan 2028: Second draft (for Blue Ribbon Panel review).  
+- May 2028: Third draft and response-to-comment document.  
+- Jun-Dec 2028: Final manuscript and publication files.
+
+The ebook will provide updated versions of content in the interest of transparency and expediency. The spirit of this approach is that author teams will have full visibility of all manual content, and interested parties will be able to track the status of the manual. Drafts will be marked as unreviewed, but otherwise, the content will be available publicly.
+
+
+
+
