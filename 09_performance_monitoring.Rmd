@@ -1,0 +1,25 @@
+# Performance Monitoring
+
+Author1, Author2, and Author3
+
+<span style="color: red;">ALL CONTENT IN THIS REPORT IS PRELIMINARY AND DRAFT. DO NOT REFERENCE FOR ANY PURPOSE.</span>
+
+Key topics:  
+
+- Preliminary monitoring: baseline, construction, compliance, early performance.  
+- Adaptive management: governance, triggers, actions.  
+- Transition to long-term operator.
+
+## Potential References
+
+USACE guide (Fischenich)  
+
+DOI guide (Williams)
+
+NNBF guidelines  
+
+van Rees, C.B., Naslund, L., Hernandez-Abrams, D.D., McKay, S.K., Woodson, C.B., Rosemond, A., McFall, B., Altman, S. and Wenger, S.J., 2022. A strategic monitoring approach for learning to improve natural infrastructure. Science of the Total Environment, 832, p.155078.
+
+Wijsman, K., Auyeung, D.S., Brashear, P., Branco, B., Graziano, K., Groffman, P., Cheng, H. and Corbett, D., 2021. Operationalizing resilience: co-creating a framework to monitor hard, natural, and nature-based shoreline features in New York State. Ecology and Society, 26(3).
+
+Wolff, E., Hamel, P., Lechner, A.M., Irvine, K., Frantzeskaki, N., Diep, L., Tavenisa, L., Welch, A., Cajilig, P.G., Sen, M. and Pottinger-Glass, C., 2026. Monitoring nature-based solutions is key for compliance, co-creation and practice improvement. Nature Sustainability, pp.1-10.

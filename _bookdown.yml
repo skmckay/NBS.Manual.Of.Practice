@@ -15,7 +15,7 @@ rmd_files: [
 "06_alternatives.Rmd", 
 "07_design.Rmd", 
 "08_constructability.Rmd", 
-"09_adaptive_management.Rmd", 
+"09_performance_monitoring.Rmd", 
 "10_asset_management.Rmd", 
 "11_references.Rmd",  
 "12_terminology.Rmd",
