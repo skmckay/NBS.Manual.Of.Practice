@@ -12,11 +12,19 @@ Key topics:
 
 ## Potential References
 
-USACE guide (Fischenich)  
+Other topics and resources: DOI guide (Williams)
 
-DOI guide (Williams)
+de Looff, H., T. Welp, N. Snider, and R. Wilmink. 2021. “Chapter 7: Adaptive Management.” In International Guidelines on Natural and Nature-Based Features for Flood Risk Management. Edited by T. S. Bridges, J. K. King, J. D. Simm, M. W. Beck, G. Collins, Q.Lodder, and R. K. Mohan. Vicksburg, MS: U.S. Army Engineer Research and Development Center.
 
-NNBF guidelines  
+Fischenich JC, Miller SJ, and Loschiavo AJ (2019) A systems approach to ecosystem adaptive management. EL-SR-19-9. U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
+
+Irving K., Mathwin R., Kotalik C.J., Webb J.A., Walters D.M., Lovett S., McKay S.K., Torrens C.L., Olson J.R., and El Jack Z.A. 2026. Adaptive modeling to inform environmental management. Environmental Management, 76 (233), https://doi.org/10.1007/s00267-026-02550-w.
+
+Peterson JT, Freeman MC (2016) Integrating modeling, monitoring, and management to reduce critical uncertainties in water resource decision making. J Environ Manag 183:361–370. https://doi.org/10.1016/j.jenvman.2016.03.015.
+
+Piercy, C. D., J. D. Simm, T. S. Bridges, M. Hettiarachchi, and Q. Lodder. 2021. “Chapter 5: NNBF Performance.” In International Guidelines on Natural and Nature-Based Features for Flood Risk Management. Edited by T. S. Bridges, J. K. King, J. D. Simm, M. W. Beck, G. Collins, Q. Lodder, and R. K. Mohan. Vicksburg, MS: U.S. Army Engineer Research and Development Center.
+
+World Bank. 2026. Monitoring Nature-Based Solutions for Climate Resilience: A Practical Guide to Indicators and Results Frameworks (English). Washington, DC: World Bank.
 
 van Rees, C.B., Naslund, L., Hernandez-Abrams, D.D., McKay, S.K., Woodson, C.B., Rosemond, A., McFall, B., Altman, S. and Wenger, S.J., 2022. A strategic monitoring approach for learning to improve natural infrastructure. Science of the Total Environment, 832, p.155078.
 

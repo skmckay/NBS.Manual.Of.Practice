@@ -21,5 +21,7 @@ Linkov, I., Bridges, T., Creutzig, F., Decker, J., Fox-Lent, C., Kröger, W., La
 
 Ostrow, K.S. and Cox, D.T., 2026. Performance-Based Design Methodology for Nature-Based Solutions: Using Mangroves to Mitigate Wave Overtopping. ASCE OPEN: Multidisciplinary Journal of Civil Engineering, 4(1), p.04026006.
 
+Piercy, C. D., J. D. Simm, T. S. Bridges, M. Hettiarachchi, and Q. Lodder. 2021. “Chapter 5: NNBF Performance.” In International Guidelines on Natural and Nature-Based Features for Flood Risk Management. Edited by T. S. Bridges, J. K. King, J. D. Simm, M. W. Beck, G. Collins, Q. Lodder, and R. K. Mohan. Vicksburg, MS: U.S. Army Engineer Research and Development Center.
+
 Suedel, B. C., Calabria, J., Bilskie, M. V., Byers, J. E., Broich, K., McKay, S. K., Tritinger, A. S., Woodson, C. B., & Dolatowski, E. (2022). Engineering coastal structures to centrally embrace biodiversity. Journal of Environmental Management, 323, Article 116138.
 
