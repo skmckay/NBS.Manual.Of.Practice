@@ -12,9 +12,14 @@ Key topics:
 
 ## Potential References
 
-Utoy paper (Menichino et al.)  
+Fischenich J.C., McKay S.K., Miller S.J., Price D., Pruitt B.A., Skaggs L.L., Suedel B.C., and Tazik D. 2013. Science-based framework for environmental benefits assessment. ERDC EL TR-13-4. U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
 
-EBA framework (Fischenich)  
+Gregory, R.S. and Keeney, R.L., 2002. Making smarter environmental management decisions. JAWRA Journal of the American Water Resources Association, 38(6), pp.1601-1612.
 
-USACE Planning process (Yoe and Orth)  
+Menichino G.T., Abera L., Rickey T.J., Phillips S., and McKay S.K. A phased approach to urban stream restoration decision-making in Utoy Creek, Atlanta, Georgia. Land, 14(3), 449; https://doi.org/10.3390/land14030449.
 
+Miller, S.J., Pruitt, B.A., Theiling, C.H., Fischenich, J.C. and Komlos, S.B., 2012. Reference concepts in ecosystem restoration and environmental benefits analysis (EBA): principles and practices. Army Corps of Engineers Vicksburg Ms Engineer Research and Development Center.
+
+Pruitt, B.A., Miller, S.J., Theiling, C.H. and Fischenich, J.C., 2012. The use of reference ecosystems as a basis for assessing restoration benefits.
+
+Yoe, C.E. and Orth, K.D., 1996. Planning manual. US Army Corps of Engineers, Water Resources Support Center, Institute for Water Resources.

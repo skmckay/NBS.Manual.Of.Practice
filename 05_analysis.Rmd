@@ -6,7 +6,7 @@ Author1, Author2, and Author3
 
 Key topics:  
 
-- Aligning levels of effort.  
+- Aligning levels of effort (Harris, Larsen, McDonald-Madden, Brunner, USACE cost engineering).  
 - Assessing project outcomes: economic, ecological, social.  
 - Assessing project performance: stability, resilience, sustainability.  
 - Estimating cost: capital, adaptive management, operations and maintenance, end of life. Economic issues like discounting and life span.  
@@ -14,10 +14,14 @@ Key topics:
 
 ## Potential References
 
-Cost estimation guidance (ISO, USACE)  
+Other topics: cost estimation guidance (ISO, USACE), Levels of effort (Harris et al., USACE cost engineering, HEC model manual), International NNBF guidelines, Life cycle cost analysis  
 
-Levels of effort (Harris et al., USACE cost engineering, HEC model manual)  
+Brunner, G., G. Savant, and R. E. Heath. 2020. Modeler Application Guidance for Steady Versus Unsteady, And 1D Versus 2D Versus 3D Hydraulic Modeling. TD-41. Hydrologic Engineering Center, Institute for Water Resources, US Army Corps of Engineers.
 
-International NNBF guidelines  
+Harris A., Richards N., and McKay S.K. 2023. Defining levels of effort for ecological models. ERDC/TN EMRRP-EM-11. U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
 
-Life cycle cost analysis  
+Larsen, Laurel G., Maarten B. Eppinga, Paola Passalacqua, Wayne M. Getz, Kenneth A. Rose, and Man Liang. 2016. “Appropriate Complexity Landscape Modeling.” Earth-Science Reviews 160: 111–30. https://doi.org/10.1016/j.earscirev.2016.06.016.
+
+McDonald-Madden, Eve, Peter W. J. Baxter, and Hugh P. Possingham. 2008. “Making Robust Decisions for Conservation with Restricted Money and Knowledge.” The Journal of Applied Ecology 45(6): 1630–38. https://doi.org/10.1111/j.1365-2664.2008.01553.x.
+
+USACE (US Army Corps of Engineers). 2016. Civil Works Cost Engineering. ER 1110-2-1302. Washington, DC: Headquarters, US Army Corps of Engineers.

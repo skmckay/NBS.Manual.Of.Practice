@@ -15,10 +15,10 @@ Key topics:
 
 ## Potential References
 
-ISO
+Other topics: ISO 55000, Canadian MNAI and standards, City of Austin, Ontario guidance
 
-Canadian MNAI and standards
+Abera, L. E., Surbeck, C. Q., & McKay, S. K. (2024). Lifecycle cost and benefit analysis for parcel-scale implementation of green stormwater infrastructure. Green Technologies and Sustainability, Article 100139. https://doi.org/10.1016/j.grets.2024.100139
 
-City of Austin docs.
+Kurth, M.H., Piercy, C.D., Jackson, C.R., Lemasson, B.H. and Harris, B.D., 2024. Life cycle management of natural infrastructure: assessment of state of practice and current tools. Frontiers in Built Environment, 9, p.1181835.
 
-Ontario guidance
+Natural Assets Initiative. 2024. Natural is infrastructure: How to include natural assets in asset management plans. A guidebook for local governments. [Natural Assets Initiative](https://naturalassetsinitiative.ca/documents/nature-is-infrastructure-how-to-include-natural-assets-in-asset-management-plans/).

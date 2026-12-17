@@ -13,8 +13,13 @@ Key topics:
 
 ## Potential References
 
-Ostrow  
+Other topics: Dynamic revetment paper
 
-Bredes  
+Bredes, A., Tso, G., Gittman, R.K., Narayan, S., Tomiczek, T., Miller, J.K. and Morris, R.L., 2024. A 20-year systematic review of wave dissipation by soft and hybrid nature-based solutions (NbS). Ecological Engineering, 209, p.107418.
 
-Dynamic revetment
+Linkov, I., Bridges, T., Creutzig, F., Decker, J., Fox-Lent, C., Kröger, W., Lambert, J. H., Levermann, A., Montreuil, B., Nathwani, J., Nyer, R., Renn, O., Scharte, B., Scheffler, A., Schreurs, P., & Thiel-Clemen, T. (2014). Changing the resilience paradigm. Nature Climate Change, 4(6), 407–409.
+
+Ostrow, K.S. and Cox, D.T., 2026. Performance-Based Design Methodology for Nature-Based Solutions: Using Mangroves to Mitigate Wave Overtopping. ASCE OPEN: Multidisciplinary Journal of Civil Engineering, 4(1), p.04026006.
+
+Suedel, B. C., Calabria, J., Bilskie, M. V., Byers, J. E., Broich, K., McKay, S. K., Tritinger, A. S., Woodson, C. B., & Dolatowski, E. (2022). Engineering coastal structures to centrally embrace biodiversity. Journal of Environmental Management, 323, Article 116138.
+

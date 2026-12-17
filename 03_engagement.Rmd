@@ -15,10 +15,14 @@ Key topics:
 
 ## Potential References
 
-Arnstein's ladder  
+Other topics: Arnstein's ladder, Stakeholder analysis, Teaming literature  
 
-Stakeholder analysis
+Crawford, B.A., Maerz, J.C. and Moore, C.T., 2026. Navigating multiple objectives, partners, and jurisdictions: Decision analysis for range‐wide conservation planning for an at‐risk species. Conservation Science and Practice, p.e70291.
 
-Initiating SDM (Crawford)  
+Crawford B.A., Katz R.A., and McKay S.K. 2017. Engaging stakeholders in natural resource decision-making. ERDC TN-EMRRP-83. U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
 
-Teaming literature  
+Herman B., McKay S.K., Altman S., Richards N.S., Reif M., Piercy C.D., and Swannack T.M. 2019. Unpacking the black box: Demystifying ecological models through interactive workshops and hands-on learning. Frontiers in Environmental Science, 7, 122. doi: 10.3389/fenvs.2019.00122.
+
+Ibrahim, A., Marshall, K., Carmen, E., Blackstock, K.L. and Waylen, K.A., 2025. Raising standards for stakeholder engagement in Nature-based Solutions: Navigating the why, when, who and how. Environmental Science & Policy, 163, p.103971.
+
+Pathak A., Del Angel D.C., and Hale C. 2026. Co-developing nature-based solutions for coastal resilience: A case study from Refugio County, Texas. Estuaries and Coasts, 49, 31.

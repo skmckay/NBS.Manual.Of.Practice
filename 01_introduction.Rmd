@@ -58,7 +58,7 @@ NBS touching many areas of engineering practice. This manual as an enabler of NI
 
 ## The need for engineering guidance
 
-What is guidance (Corwin et al. 2026)? Spectrum. Massive growth of interdisciplinary guidance on nature-based solutions. 
+What is guidance (Simm et al. 2026, Corwin et al. 2026)? Spectrum. Massive growth of interdisciplinary guidance on nature-based solutions. 
 
 ```{r fig-guidance-hierarchy, fig.cap="Hierarchy of guidance across areas of engineering practice."}
 knitr::include_graphics("images/01_Guidance_Corwin-2026.png")
@@ -112,3 +112,29 @@ How will the manual be delivered: modular, adaptable, accessible
 
 Version control model. Describe updating process.
 
+
+## Potential References
+
+Bridges, T. S., J. K. King, J. D. Simm, M. W. Beck, G. Collins, Q. Lodder, and R. K. Mohan, eds. 2021. International Guidelines on Natural and Nature‑Based Features for Flood Risk Management. Vicksburg, MS: U.S. Army Engineer Research and Development Center.
+
+Cohen-Shacham, E., Andrade, A., Dalton, J., Dudley, N., Jones, M., Kumar, C., Maginnis, S., Maynard, S., Nelson, C.R., Renaud, F.G. and Welling, R., 2019. Core principles for successfully implementing and upscaling Nature-based Solutions. Environmental Science & Policy, 98, pp.20-29.
+
+Cook, E.M., Kim, Y., Grimm, N.B., McPhearson, T., Anderson, P., Bulkeley, H., Collier, M.J., Diep, L., Morató, J. and Zhou, W., 2025. Nature-based solutions for urban sustainability. Proceedings of the National Academy of Sciences, 122(29), p.e2315909122.
+
+Corwin, E., Reguero, B.G., McKay, S.K., Piercy, C.D., Pontee, N.I., Tomiczek, T., Jameson, T., Narayan, S., Sridharan, V.K. and Bledsoe, B.P., 2026. Nature-Based Design Standards: Past, Present, and Future. ASCE OPEN: Multidisciplinary Journal of Civil Engineering, 4(1), p.04026002.
+
+Feagin, R.A., Bridges, T.S., Bledsoe, B., Losos, E., Ferreira, S., Corwin, E., Lodder, Q., Beck, M.W., Reguero, B., Sutton-Grier, A. and Figlus, J., 2021. Infrastructure investment must incorporate Nature’s lessons in a rapidly changing world. One Earth, 4(10), pp.1361-1364.
+
+McPhearson T., Kabisch N., and Frantzeskaki N. 2023. Nature-based solutions for cities. Edward Elgar Publishing, Northampton, Massachusetts.
+
+McKay, S.K., Wenger, S.J., van Rees, C.B., Bledsoe, B.P. and Bridges, T.S., 2023. Jointly advancing infrastructure and biodiversity conservation. Nature Reviews Earth & Environment, pp.1-3.
+
+McPhearson and Diep. 2025. NATURA Global Roadmap for Urban Nature-based Solutions. Website for download of the regional manuals.
+
+Nesshöver, C., Assmuth, T., Irvine, K.N., Rusch, G.M., Waylen, K.A., Delbaere, B., Haase, D., Jones-Walters, L., Keune, H., Kovacs, E. and Krauze, K., 2017. The science, policy and practice of nature-based solutions: An interdisciplinary perspective. Science of the total environment, 579, pp.1215-1227.
+
+Simm, J., Penning-Rowsell, E., Vonk, B., Huijskes, E., McVicker, J., Bridges, T. and Woods-Ballard, B., 2026. Developing verified, validated and user-friendly guidance for flood risk management: the PIME framework. Journal of Coastal and Riverine Flood Risk, 5.
+
+Singhvi, A., Luijendijk, A.P. and van Oudenhoven, A.P., 2022. The grey–green spectrum: A review of coastal protection interventions. Journal of Environmental Management, 311, p.114824.
+
+van Rees C.B., Hernández-Abrams D.D., Shudtz M., Lammers R., Byers J., Bledsoe B.P., Bilskie M.V., Calabria J., Chambers M., Dolatowski E., Ferreira S., Naslund L., Nelson D.R., Nibbelink N., Suedel B., Tritinger A., Woodson C.B., McKay S.K., and Wenger S.J. 2023. Reimagining infrastructure for a biodiversity future. Proceedings of the National Academy of Sciences, 120 (46), e2214334120, https://doi.org/10.1073/pnas.2214334120.
